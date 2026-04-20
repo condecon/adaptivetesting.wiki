@@ -1,22 +1,41 @@
 # adaptivetesting
+![Logo of the adaptivetesting package](_static/logo.svg)
 
-*adaptivetesting* is a Python package for computer-aided adaptive
-testing that can be used to simulate and implement custom adaptive tests
-in real-world testing scenarios.
+![Following SPEC 0](_static/spec0.svg)
+![Supported Python Versions](_static/python.svg)
+![Package Repositories: PyPi, conda-forge](_static/package.svg)
 
-# Getting Started
+## Features
 
----
+* **IRT Models**
+  * 4PL, 3PL, 2PL, Rasch
+  * GRM
+  * GPCM
+* **Ability Estimators**
+  * Maximum Likelihood
+  * Bayes Modal 
+  * Expected a Posteriori  
+* **Item Selection**
+  * MFI
+* **Exposure Control**
+  * Randomesque
+  * Maximum Priority Index
+* **Content Balancing**
+  * Maximum Priority Index
+  * Weighted Penalty Model
+  * **Stopping Criterion**
+  * Standard Error
+  * Test Length
 
-Required Python version: >= 3.11 (other versions may work, but they are not officially supported)
+
+## Package Installation
+### PyPi
 
 ```bash
 pip install adaptivetesting
 ```
 
-If you want to install the current development version,
-you can do so by running the following command:
-
+### Conda
 ```bash
-pip install git+https://github.com/condecon/adaptivetesting
+conda install conda-forge::adaptivetesting
 ```
